@@ -1,2 +1,12 @@
-// Auto-generated placeholder for StudentNavbar.jsx
-export default function StudentNavbar() {{{{ return (<div>StudentNavbar Component</div>); }}}}
+import React from "react";
+import { Link } from "react-router-dom";
+
+const StudentNavbar = () => (
+  <nav>
+    <Link to="/courses">Courses</Link>
+    <Link to="/learning">Learning</Link>
+    <Link to="/quiz">Quiz</Link>
+  </nav>
+);
+
+export default StudentNavbar;

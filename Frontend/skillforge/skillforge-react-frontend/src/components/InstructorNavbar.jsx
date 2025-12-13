@@ -1,2 +1,11 @@
-// Auto-generated placeholder for InstructorNavbar.jsx
-export default function InstructorNavbar() {{{{ return (<div>InstructorNavbar Component</div>); }}}}
+import React from "react";
+import { Link } from "react-router-dom";
+
+const InstructorNavbar = () => (
+  <nav>
+    <Link to="/educate">Educate</Link>
+    <Link to="/courses">My Courses</Link>
+  </nav>
+);
+
+export default InstructorNavbar;
