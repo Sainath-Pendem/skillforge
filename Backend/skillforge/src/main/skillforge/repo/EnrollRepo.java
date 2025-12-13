@@ -1,6 +1,5 @@
 package com.example.skillforge.repo;
 
-public class EnrollRepo {
-
-    // Auto-generated skeleton based on project requirements
+public interface EnrollRepo extends JpaRepository<Enroll, Long> {
+    List<Enroll> findByStudent_Id(Long studentId);
 }

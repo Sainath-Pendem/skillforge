@@ -1,6 +1,21 @@
 package com.example.skillforge.model;
 
+import jakarta.persistence.*;
+import lombok.*;
+
+@Entity
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 public class Enroll {
 
-    // Auto-generated skeleton based on project requirements
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long eId;
+
+    @ManyToOne
+    private Users student;
+
+    @ManyToOne
+    private Course course;
 }

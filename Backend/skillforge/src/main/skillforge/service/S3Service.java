@@ -1,6 +1,13 @@
-package com.example.skillforge.service;
+package com.example.skillforge.Services;
 
+import org.springframework.stereotype.Service;
+import org.springframework.web.multipart.MultipartFile;
+
+@Service
 public class S3Service {
 
-    // Auto-generated skeleton based on project requirements
+    public String uploadFile(MultipartFile file) {
+        // AWS S3 upload logic
+        return "https://s3.amazonaws.com/skillforge/" + file.getOriginalFilename();
+    }
 }

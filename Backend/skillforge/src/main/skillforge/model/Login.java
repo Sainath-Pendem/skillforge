@@ -2,5 +2,6 @@ package com.example.skillforge.model;
 
 public class Login {
 
-    // Auto-generated skeleton based on project requirements
+    private String email;
+    private String password;
 }

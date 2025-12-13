@@ -1,6 +1,6 @@
 package com.example.skillforge.repo;
 
-public class UserRepo {
-
-    // Auto-generated skeleton based on project requirements
+public interface UsersRepo extends JpaRepository<Users, Long> {
+    Optional<Users> findByEmail(String email);
 }
+

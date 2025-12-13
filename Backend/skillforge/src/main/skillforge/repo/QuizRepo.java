@@ -1,6 +1,4 @@
 package com.example.skillforge.repo;
 
-public class QuizRepo {
-
-    // Auto-generated skeleton based on project requirements
+public interface QuizRepo extends JpaRepository<Quiz, Long> {
 }
